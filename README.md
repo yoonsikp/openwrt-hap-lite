@@ -33,7 +33,7 @@ Kernel modules for this kernel must come from this build: official `kmod-*` pack
 
 ## Install
 - **From OpenWrt 19.07:** `sysupgrade -n` with the non-v7 image.
-- **From RouterOS, or to recover:** netboot an (initramfs)[https://downloads.openwrt.org/releases/19.07.10/targets/ar71xx/mikrotik/] such as `rb-nor-flash-16M-initramfs-kernel.bin` from (recovery mode)[https://openwrt.org/toh/mikrotik/rb941-2nd] (BOOTP/TFTP on port 1; hold reset at power-on until the LED goes off), then write the image from RAM without copying it to `/tmp` first: `cat image.bin | ssh root@192.168.1.1 'mtd -e firmware write - firmware'`.
+- **From RouterOS, or to recover:** netboot an [initramfs](https://downloads.openwrt.org/releases/19.07.10/targets/ar71xx/mikrotik/) such as `rb-nor-flash-16M-initramfs-kernel.bin` from [recovery mode](https://openwrt.org/toh/mikrotik/rb941-2nd) (BOOTP/TFTP on port 1; hold reset at power-on until the LED goes off), then write the image from RAM without copying it to `/tmp` first: `cat image.bin | ssh root@192.168.1.1 'mtd -e firmware write - firmware'`.
 
 ## After installing
 - Set a root password (`passwd`).
