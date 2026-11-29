@@ -1,5 +1,5 @@
 # OpenWrt 25.12 for the MikroTik hAP lite (RB941-2nD)
-The hAP lite (QCA9533, 32 MiB RAM, 16 MiB NOR) was supported up to OpenWrt 19.07 (ar71xx) but never ported to ath79. This configuration provides the latest kernel along with WPA3, 802.11s mesh, and IPv6 support, and uses even less RAM than the previous 19.07 kernel. With the help of Claude Code, see CHANGES.md for an in-depth analysis.
+The hAP lite (QCA9533, 32 MiB RAM, 16 MiB NOR) was supported up to OpenWrt 19.07 (ar71xx) but never ported to ath79. This configuration provides the latest kernel along with WPA3, 802.11s mesh, and IPv6 support, and uses even less RAM than the previous 19.07 kernel. With the help of Claude Code, see CHANGES.md for an in-depth analysis. You can find the 
 
 ## Files
 Two patches for OpenWrt v25.12.6:
@@ -33,7 +33,7 @@ Kernel modules for this kernel must come from this build: official `kmod-*` pack
 
 ## Install
 - **From OpenWrt 19.07:** `sysupgrade -n` with the non-v7 image.
-- **From RouterOS, or to recover:** netboot an initramfs from RouterBOOT (BOOTP/TFTP on port 1; hold reset at power-on until the LED goes off), then write the image from RAM without copying it to `/tmp` first: `cat image.bin | ssh root@192.168.1.1 'mtd -e firmware write - firmware'`.
+- **From RouterOS, or to recover:** netboot an (initramfs)[https://downloads.openwrt.org/releases/19.07.10/targets/ar71xx/mikrotik/] such as `rb-nor-flash-16M-initramfs-kernel.bin` from (recovery mode)[https://openwrt.org/toh/mikrotik/rb941-2nd] (BOOTP/TFTP on port 1; hold reset at power-on until the LED goes off), then write the image from RAM without copying it to `/tmp` first: `cat image.bin | ssh root@192.168.1.1 'mtd -e firmware write - firmware'`.
 
 ## After installing
 - Set a root password (`passwd`).
