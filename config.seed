@@ -1,0 +1,36 @@
+CONFIG_TARGET_ath79=y
+CONFIG_TARGET_ath79_mikrotik=y
+CONFIG_TARGET_ath79_mikrotik_DEVICE_mikrotik_routerboard-941-2nd=y
+
+# kernel: small, no debug or container features
+# CONFIG_KERNEL_CC_OPTIMIZE_FOR_PERFORMANCE is not set
+CONFIG_KERNEL_CC_OPTIMIZE_FOR_SIZE=y
+# CONFIG_KERNEL_PRINTK is not set
+# CONFIG_KERNEL_KALLSYMS is not set
+# CONFIG_KERNEL_DEBUG_INFO is not set
+# CONFIG_KERNEL_DEBUG_FS is not set
+# CONFIG_KERNEL_MAGIC_SYSRQ is not set
+# CONFIG_KERNEL_ELF_CORE is not set
+# CONFIG_KERNEL_COREDUMP is not set
+# CONFIG_KERNEL_AIO is not set
+# CONFIG_KERNEL_MEMCG is not set
+# CONFIG_KERNEL_BLK_CGROUP is not set
+# CONFIG_KERNEL_CGROUP_BPF is not set
+# CONFIG_KERNEL_CGROUP_RDMA is not set
+# CONFIG_KERNEL_CGROUP_SCHED is not set
+# CONFIG_KERNEL_NAMESPACES is not set
+# CONFIG_PACKAGE_procd-ujail is not set
+# CONFIG_PACKAGE_MAC80211_DEBUGFS is not set
+CONFIG_TARGET_SQUASHFS_BLOCK_SIZE=64
+CONFIG_KERNEL_SQUASHFS_FRAGMENT_CACHE_SIZE=2
+
+# packages
+# CONFIG_PACKAGE_wpad-basic-mbedtls is not set
+CONFIG_PACKAGE_wpad-mesh-mbedtls=y
+CONFIG_PACKAGE_zram-swap=y
+CONFIG_PACKAGE_luci-light=y
+# CONFIG_PACKAGE_ppp is not set
+# CONFIG_PACKAGE_ppp-mod-pppoe is not set
+# CONFIG_PACKAGE_uboot-envtools is not set
+CONFIG_BUSYBOX_CUSTOM=y
+# CONFIG_BUSYBOX_CONFIG_NTPD is not set

@@ -1,0 +1,8 @@
+# Wi-Fi on from the first boot, open, SSID "OpenWrt", on lan
+. /lib/functions/uci-defaults.sh
+
+board_config_update
+ucidef_set_wireless all OpenWrt none
+board_config_flush
+
+exit 0
