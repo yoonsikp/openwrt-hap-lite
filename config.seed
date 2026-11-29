@@ -34,3 +34,6 @@ CONFIG_PACKAGE_luci-light=y
 # CONFIG_PACKAGE_uboot-envtools is not set
 CONFIG_BUSYBOX_CUSTOM=y
 # CONFIG_BUSYBOX_CONFIG_NTPD is not set
+
+# no RAM image as it will OOM
+# CONFIG_TARGET_ROOTFS_INITRAMFS is not set
