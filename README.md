@@ -1,5 +1,5 @@
 # OpenWrt 25.12 for the MikroTik hAP lite (RB941-2nD)
-The hAP lite (QCA9533, 32 MiB RAM, 16 MiB NOR) was supported up to OpenWrt 19.07 (ar71xx) but never ported to ath79. This configuration provides the latest kernel along with WPA3, 802.11s, and IPv6 support, and uses even less RAM than the previous 19.07 kernel. With the help of Claude Code, see CHANGES.md for an in-depth analysis.
+The hAP lite (QCA9533, 32 MiB RAM, 16 MiB NOR) was supported up to OpenWrt 19.07 (ar71xx) but never ported to ath79. This configuration provides the latest kernel along with WPA3, 802.11s mesh, and IPv6 support, and uses even less RAM than the previous 19.07 kernel. With the help of Claude Code, see CHANGES.md for an in-depth analysis.
 
 ## Files
 Two patches for OpenWrt v25.12.6:
