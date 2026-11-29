@@ -38,5 +38,6 @@ Kernel modules for this kernel must come from this build: official `kmod-*` pack
 ## After installing
 - Set a root password (`passwd`).
 - Install packages from one repository at a time: `apk add --no-cache --repositories-file /dev/null -X <repo>/packages.adb …`. A plain `apk update` loads every repository into RAM. Rebuilding kernel is safer.
+- Reduce log size with `uci set system.@system[0].log_size='32'; uci commit system; /etc/init.d/log restart`
 
 Tested on a hAP lite with RouterBOOT 6 (upgraded from 19.07), as a mesh node.
