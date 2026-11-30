@@ -8,13 +8,11 @@ The hAP lite was supported by ar71xx (rb-941-2nd, OpenWrt 19.07) but
 never ported to ath79. Hardware data from ar71xx mach-rbspi.c
 (rbhapl_setup) and its board scripts:
 
-- SoC: QCA9533, 32 MiB RAM, 16 MiB SPI NOR
-- Ethernet: 4 ports on the built-in switch (PHY0-PHY3) behind GMAC1;
-  port 1 (internet, WAN) is PHY3, ports 2-4 are PHY2-PHY0; GMAC0 unused
-- Wi-Fi: SoC WMAC 2.4 GHz, calibration in hard_config wlan_data at
-  0x1000, MAC = base + 4
-- LED: user (GPIO14, active low); button: reset (GPIO16)
-
+SoC: QCA9533, 32 MiB RAM, 16 MiB SPI NOR
+Ethernet: 4 ports on the built-in switch (PHY0-PHY3) behind GMAC1;
+port 1 (internet, WAN) is PHY3, ports 2-4 are PHY2-PHY0; GMAC0 unused
+Wi-Fi: SoC WMAC 2.4 GHz, calibration in hard_config wlan_data at 0x1000, MAC = base + 4
+LED: user (GPIO14, active low); button: reset (GPIO16)
 MACs: WAN = base, LAN = base + 1 (the default case).
 
 Install: netboot the initramfs image (RouterBOOT, BOOTP/TFTP), then
