@@ -8,7 +8,7 @@ Two patches for OpenWrt v25.12.6:
 - `0002`: a kernel slimmed for this board only. The shared ath79/mikrotik
   kernel runs out of memory: LED solid, no DHCP, no Wi-Fi.
 
-`config.seed`: size-optimised kernel without printk, kallsyms, debugfs, memory cgroups or namespaces, PPPoE, ntpd; **includes luci-light, wpad-mesh-mbedtls (802.11s mesh, WPA3), zram-swap;**
+`config.seed`: size-optimised kernel without printk, kallsyms, debugfs, memory cgroups or namespaces, PPPoE, ntpd; **includes luci-light, wpad-mesh-mbedtls (802.11s mesh, WPA3), zram-swap;** To add WireGuard support, add `CONFIG_PACKAGE_kmod-wireguard=y` and `CONFIG_PACKAGE_wireguard-tools=y`
 
 `files/`: disable serial console (saves RAM), enable Wi-Fi on first boot, SSID `OpenWrt`. To build without open Wi-Fi, delete `files/etc/board.d/50_open_wifi`;
 
